@@ -1,0 +1,196 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-71fbfc4a979bb49ab800.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "Custom_Windows",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "all_aotstats::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_aotstats-Debug-570e4034f3945ce9fdeb.json",
+					"name" : "all_aotstats",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint-Debug-d5bf5502e283de707c22.json",
+					"name" : "all_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_json-Debug-ba87c8895de5c769ec85.json",
+					"name" : "all_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_module-Debug-e40da403360a2d5c85a5.json",
+					"name" : "all_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmltyperegistrations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmltyperegistrations-Debug-eb0b8222f75c1aefcc8b.json",
+					"name" : "all_qmltyperegistrations",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appCustom_Windows::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appCustom_Windows-Debug-9cd6826f45e9ba83654c.json",
+					"name" : "appCustom_Windows",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appCustom_Windows_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appCustom_Windows_autogen-Debug-9c64c540032bedc6acfb.json",
+					"name" : "appCustom_Windows_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appCustom_Windows_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appCustom_Windows_autogen_timestamp_deps-Debug-cbad245d45d9a9c3e85a.json",
+					"name" : "appCustom_Windows_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appCustom_Windows_copy_qml::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appCustom_Windows_copy_qml-Debug-13ec27c5e76fa26a5461.json",
+					"name" : "appCustom_Windows_copy_qml",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appCustom_Windows_copy_res::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appCustom_Windows_copy_res-Debug-5df84fdb0a208d8d34bd.json",
+					"name" : "appCustom_Windows_copy_res",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appCustom_Windows_qmlimportscan::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appCustom_Windows_qmlimportscan-Debug-5afe0a4b48fc178a2f43.json",
+					"name" : "appCustom_Windows_qmlimportscan",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appCustom_Windows_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appCustom_Windows_qmllint-Debug-88e7e40c684682c68e47.json",
+					"name" : "appCustom_Windows_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appCustom_Windows_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appCustom_Windows_qmllint_json-Debug-c8b0a37863275a45ed85.json",
+					"name" : "appCustom_Windows_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appCustom_Windows_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appCustom_Windows_qmllint_module-Debug-778db98eed7376d893c6.json",
+					"name" : "appCustom_Windows_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appCustom_Windows_qmltyperegistration::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appCustom_Windows_qmltyperegistration-Debug-7c34809e11b6e41a7a7d.json",
+					"name" : "appCustom_Windows_qmltyperegistration",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "module_appCustom_Windows_aotstats_target::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-module_appCustom_Windows_aotstats_target-Debug-6bfdb9f9b0a76c2f83f8.json",
+					"name" : "module_appCustom_Windows_aotstats_target",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/user/Documents/Custom_Windows/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug",
+		"source" : "C:/Users/user/Documents/Custom_Windows"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

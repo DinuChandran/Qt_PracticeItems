@@ -1,0 +1,7 @@
+<RCC>
+    <qresource prefix="/">
+        <file>qml/TrapezoidConrol.qml</file>
+        <file>qml/BPMRect.qml</file>
+        <file>qml/DiscanRect.qml</file>
+    </qresource>
+</RCC>

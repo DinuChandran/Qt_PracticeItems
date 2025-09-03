@@ -1,0 +1,194 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-3f8f55c41d532b2078d7.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11
+					]
+				},
+				{
+					"build" : "QXlsx/QXlsx",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-QXlsx.QXlsx-Debug-a656ea32d07a6406fe24.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 1,
+					"source" : "QXlsx/QXlsx",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"childIndexes" : 
+					[
+						1
+					],
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "ChartXlsExample",
+					"targetIndexes" : 
+					[
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11
+					]
+				},
+				{
+					"directoryIndexes" : 
+					[
+						1
+					],
+					"name" : "QXlsx",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 1,
+					"id" : "QXlsx::@1b493ba508beeadfe30f",
+					"jsonFile" : "target-QXlsx-Debug-959ad70a569b2448d8f0.json",
+					"name" : "QXlsx",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "QXlsx_autogen::@1b493ba508beeadfe30f",
+					"jsonFile" : "target-QXlsx_autogen-Debug-a6ff66ac7542e0414eb0.json",
+					"name" : "QXlsx_autogen",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "QXlsx_autogen_timestamp_deps::@1b493ba508beeadfe30f",
+					"jsonFile" : "target-QXlsx_autogen_timestamp_deps-Debug-db4bf2d7eecc89ea5d57.json",
+					"name" : "QXlsx_autogen_timestamp_deps",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_aotstats::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_aotstats-Debug-eb46bc8776e06840ad01.json",
+					"name" : "all_aotstats",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmltyperegistrations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmltyperegistrations-Debug-0f5199795fbf0449f32b.json",
+					"name" : "all_qmltyperegistrations",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appChartXlsExample::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appChartXlsExample-Debug-e53b095773651a61cce7.json",
+					"name" : "appChartXlsExample",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appChartXlsExample_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appChartXlsExample_autogen-Debug-93e9e746359a6ee5bb47.json",
+					"name" : "appChartXlsExample_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appChartXlsExample_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appChartXlsExample_autogen_timestamp_deps-Debug-6e493835768cc2155af3.json",
+					"name" : "appChartXlsExample_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appChartXlsExample_copy_qml::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appChartXlsExample_copy_qml-Debug-46abe64bbda4330b4dea.json",
+					"name" : "appChartXlsExample_copy_qml",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appChartXlsExample_copy_res::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appChartXlsExample_copy_res-Debug-b2ecb987b6dd1862d42f.json",
+					"name" : "appChartXlsExample_copy_res",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appChartXlsExample_qmlimportscan::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appChartXlsExample_qmlimportscan-Debug-b6eb668196e5979c86d3.json",
+					"name" : "appChartXlsExample_qmlimportscan",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appChartXlsExample_qmltyperegistration::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appChartXlsExample_qmltyperegistration-Debug-4b1bd69ed2c7e566b423.json",
+					"name" : "appChartXlsExample_qmltyperegistration",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/user/Documents/ChartXlsExample/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug",
+		"source" : "C:/Users/user/Documents/ChartXlsExample"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

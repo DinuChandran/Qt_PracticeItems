@@ -1,0 +1,535 @@
+[
+    {
+        "classes": [
+            {
+                "className": "MyHandler",
+                "lineNumber": 7,
+                "object": true,
+                "qualifiedClassName": "MyHandler",
+                "slots": [
+                    {
+                        "access": "public",
+                        "index": 0,
+                        "name": "handleButtonClicked",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QObject"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "MyHandler.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "Notifier",
+                "lineNumber": 8,
+                "object": true,
+                "qualifiedClassName": "Notifier",
+                "signals": [
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "message",
+                                "type": "QString"
+                            }
+                        ],
+                        "index": 0,
+                        "name": "messageChanged",
+                        "returnType": "void"
+                    }
+                ],
+                "slots": [
+                    {
+                        "access": "private",
+                        "index": 1,
+                        "name": "sendMessage",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QObject"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "Notifier.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "SlideHandler",
+                "lineNumber": 8,
+                "object": true,
+                "qualifiedClassName": "SlideHandler",
+                "signals": [
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "message",
+                                "type": "QString"
+                            }
+                        ],
+                        "index": 0,
+                        "name": "messageChanged",
+                        "returnType": "void"
+                    }
+                ],
+                "slots": [
+                    {
+                        "access": "public",
+                        "index": 1,
+                        "name": "sendMessage",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QObject"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "SlideHandler.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "Backend",
+                "lineNumber": 9,
+                "methods": [
+                    {
+                        "access": "public",
+                        "index": 0,
+                        "name": "randomMessage",
+                        "returnType": "QString"
+                    },
+                    {
+                        "access": "public",
+                        "index": 1,
+                        "name": "getMessage",
+                        "returnType": "QString"
+                    }
+                ],
+                "object": true,
+                "qualifiedClassName": "Backend",
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QObject"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "backend.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "QuoteManager",
+                "lineNumber": 9,
+                "object": true,
+                "qualifiedClassName": "QuoteManager",
+                "signals": [
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "content",
+                                "type": "QString"
+                            },
+                            {
+                                "name": "author",
+                                "type": "QString"
+                            }
+                        ],
+                        "index": 0,
+                        "name": "newQuote",
+                        "returnType": "void"
+                    }
+                ],
+                "slots": [
+                    {
+                        "access": "public",
+                        "index": 1,
+                        "name": "fetchQuote",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "private",
+                        "arguments": [
+                            {
+                                "name": "reply",
+                                "type": "QNetworkReply*"
+                            }
+                        ],
+                        "index": 2,
+                        "name": "onReplyFinished",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QObject"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "quotemanager.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "ShapeChanger",
+                "lineNumber": 7,
+                "object": true,
+                "qualifiedClassName": "ShapeChanger",
+                "signals": [
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "newShape",
+                                "type": "QString"
+                            }
+                        ],
+                        "index": 0,
+                        "name": "shapeChanged",
+                        "returnType": "void"
+                    }
+                ],
+                "slots": [
+                    {
+                        "access": "private",
+                        "index": 1,
+                        "name": "updateShape",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QObject"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "shapechanger.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "Forcast",
+                "gadget": true,
+                "lineNumber": 9,
+                "properties": [
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 0,
+                        "member": "longitude",
+                        "name": "longitude",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "long",
+                        "user": false
+                    },
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 1,
+                        "member": "latitude",
+                        "name": "latitude",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "long",
+                        "user": false
+                    },
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 2,
+                        "member": "description",
+                        "name": "description",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "QString",
+                        "user": false
+                    },
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 3,
+                        "member": "temparature",
+                        "name": "temparature",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "long",
+                        "user": false
+                    },
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 4,
+                        "member": "feelsLike",
+                        "name": "feelsLike",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "long",
+                        "user": false
+                    },
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 5,
+                        "member": "tempMin",
+                        "name": "tempMin",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "long",
+                        "user": false
+                    },
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 6,
+                        "member": "tempMax",
+                        "name": "tempMax",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "long",
+                        "user": false
+                    },
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 7,
+                        "member": "pressure",
+                        "name": "pressure",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "long",
+                        "user": false
+                    },
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 8,
+                        "member": "humidity",
+                        "name": "humidity",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "long",
+                        "user": false
+                    },
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 9,
+                        "member": "seaLevel",
+                        "name": "seaLevel",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "long",
+                        "user": false
+                    },
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 10,
+                        "member": "grndLevel",
+                        "name": "grndLevel",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "long",
+                        "user": false
+                    },
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 11,
+                        "member": "windSpeed",
+                        "name": "windSpeed",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "long",
+                        "user": false
+                    },
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 12,
+                        "member": "windDeg",
+                        "name": "windDeg",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "long",
+                        "user": false
+                    },
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 13,
+                        "member": "windGust",
+                        "name": "windGust",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "long",
+                        "user": false
+                    },
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 14,
+                        "member": "sunrise",
+                        "name": "sunrise",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "long",
+                        "user": false
+                    },
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 15,
+                        "member": "sunset",
+                        "name": "sunset",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "long",
+                        "user": false
+                    },
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 16,
+                        "member": "timezone",
+                        "name": "timezone",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "long",
+                        "user": false
+                    }
+                ],
+                "qualifiedClassName": "Forcast"
+            },
+            {
+                "className": "weatherselector",
+                "lineNumber": 50,
+                "methods": [
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "city",
+                                "type": "QString"
+                            }
+                        ],
+                        "index": 3,
+                        "name": "receiveCityname",
+                        "returnType": "void"
+                    }
+                ],
+                "object": true,
+                "qualifiedClassName": "weatherselector",
+                "signals": [
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "desc",
+                                "type": "QString"
+                            },
+                            {
+                                "name": "temp",
+                                "type": "double"
+                            }
+                        ],
+                        "index": 0,
+                        "name": "cityWeather",
+                        "returnType": "void"
+                    }
+                ],
+                "slots": [
+                    {
+                        "access": "public",
+                        "index": 1,
+                        "name": "getWeather",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "private",
+                        "arguments": [
+                            {
+                                "name": "reply",
+                                "type": "QNetworkReply*"
+                            }
+                        ],
+                        "index": 2,
+                        "name": "onReplyFinished",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QObject"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "weatherselector.h",
+        "outputRevision": 69
+    }
+]

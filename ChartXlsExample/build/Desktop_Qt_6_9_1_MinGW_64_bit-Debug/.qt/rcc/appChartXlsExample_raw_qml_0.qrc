@@ -1,0 +1,7 @@
+<RCC>
+  <qresource prefix="/qt/qml/ChartXlsExample/">
+    <file alias="Resources.qrc">C:/Users/user/Documents/ChartXlsExample/Resources.qrc</file>
+    <file alias="data/chart.xlsx">C:/Users/user/Documents/ChartXlsExample/data/chart.xlsx</file>
+  </qresource>
+</RCC>
+

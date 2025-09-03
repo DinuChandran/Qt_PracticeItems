@@ -1,0 +1,15 @@
+<RCC>
+  <qresource prefix="/qt/qml/CaseStudy1/">
+    <file alias="Main.qml">C:/Users/user/Documents/CaseStudy1/Main.qml</file>
+    <file alias="PostTreatmentUI.qml">C:/Users/user/Documents/CaseStudy1/PostTreatmentUI.qml</file>
+    <file alias="Redrectangle.qml">C:/Users/user/Documents/CaseStudy1/Redrectangle.qml</file>
+    <file alias="Layeredbutton.qml">C:/Users/user/Documents/CaseStudy1/Layeredbutton.qml</file>
+    <file alias="MeasurementRect.qml">C:/Users/user/Documents/CaseStudy1/MeasurementRect.qml</file>
+    <file alias="DisplayTabView.qml">C:/Users/user/Documents/CaseStudy1/DisplayTabView.qml</file>
+    <file alias="Footer.qml">C:/Users/user/Documents/CaseStudy1/Footer.qml</file>
+    <file alias="ActionBar.qml">C:/Users/user/Documents/CaseStudy1/ActionBar.qml</file>
+    <file alias="BlueButton.qml">C:/Users/user/Documents/CaseStudy1/BlueButton.qml</file>
+    <file alias="resources.qrc">C:/Users/user/Documents/CaseStudy1/resources.qrc</file>
+  </qresource>
+</RCC>
+

@@ -1,0 +1,5 @@
+module GridLayoutAnimation
+typeinfo appGridLayoutAnimation.qmltypes
+prefer :/qt/qml/GridLayoutAnimation/
+Main 1.0 Main.qml
+

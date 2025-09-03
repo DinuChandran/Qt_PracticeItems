@@ -1,0 +1,196 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-a2b89493eab01a5d31d5.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "ParticleAnimation",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "all_aotstats::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_aotstats-Debug-208ed369481e7a029c87.json",
+					"name" : "all_aotstats",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint-Debug-d581c1b167fa1ded1241.json",
+					"name" : "all_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_json-Debug-6184da2ce3e1b02c87d2.json",
+					"name" : "all_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_module-Debug-6ac85a75bf279c54233e.json",
+					"name" : "all_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmltyperegistrations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmltyperegistrations-Debug-804dfa0b7543ca5a98e2.json",
+					"name" : "all_qmltyperegistrations",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appParticleAnimation::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appParticleAnimation-Debug-02f24923bf97a9b8e5ac.json",
+					"name" : "appParticleAnimation",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appParticleAnimation_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appParticleAnimation_autogen-Debug-693cef1e11259f5c14be.json",
+					"name" : "appParticleAnimation_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appParticleAnimation_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appParticleAnimation_autogen_timestamp_deps-Debug-ade6b3922b65f23b4621.json",
+					"name" : "appParticleAnimation_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appParticleAnimation_copy_qml::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appParticleAnimation_copy_qml-Debug-8f8680a0d5dbf66dd3d8.json",
+					"name" : "appParticleAnimation_copy_qml",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appParticleAnimation_copy_res::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appParticleAnimation_copy_res-Debug-2b79795d66f8916a57ea.json",
+					"name" : "appParticleAnimation_copy_res",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appParticleAnimation_qmlimportscan::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appParticleAnimation_qmlimportscan-Debug-d18a6e12633574494ac6.json",
+					"name" : "appParticleAnimation_qmlimportscan",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appParticleAnimation_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appParticleAnimation_qmllint-Debug-aff981a4b1bb13974979.json",
+					"name" : "appParticleAnimation_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appParticleAnimation_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appParticleAnimation_qmllint_json-Debug-97f189cecd77f9e41df1.json",
+					"name" : "appParticleAnimation_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appParticleAnimation_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appParticleAnimation_qmllint_module-Debug-0d3c72abedecdbdfad94.json",
+					"name" : "appParticleAnimation_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appParticleAnimation_qmltyperegistration::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appParticleAnimation_qmltyperegistration-Debug-3f7004cfe991214f61cb.json",
+					"name" : "appParticleAnimation_qmltyperegistration",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "module_appParticleAnimation_aotstats_target::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-module_appParticleAnimation_aotstats_target-Debug-ff965497f19d0b4c4b29.json",
+					"name" : "module_appParticleAnimation_aotstats_target",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/user/Documents/ParticleAnimation/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug",
+		"source" : "C:/Users/user/Documents/ParticleAnimation"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

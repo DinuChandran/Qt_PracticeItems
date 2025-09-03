@@ -1,0 +1,196 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-953f42e6efb5b8f942b2.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "TrapezoidSample",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "all_aotstats::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_aotstats-Debug-aefb082eb96a61ed67c2.json",
+					"name" : "all_aotstats",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint-Debug-640069bef5e4a19ed362.json",
+					"name" : "all_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_json-Debug-d1d66d8cca8a87b784d9.json",
+					"name" : "all_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_module-Debug-326347a851103a91c19a.json",
+					"name" : "all_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmltyperegistrations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmltyperegistrations-Debug-bde63b3ab31851711ac4.json",
+					"name" : "all_qmltyperegistrations",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appTrapezoidSample::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appTrapezoidSample-Debug-bcba84bfe66a7d5e5cee.json",
+					"name" : "appTrapezoidSample",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appTrapezoidSample_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appTrapezoidSample_autogen-Debug-0ebd38fc6f63bd8152df.json",
+					"name" : "appTrapezoidSample_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appTrapezoidSample_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appTrapezoidSample_autogen_timestamp_deps-Debug-eb9ec359d30f221fbb37.json",
+					"name" : "appTrapezoidSample_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appTrapezoidSample_copy_qml::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appTrapezoidSample_copy_qml-Debug-54865bfe78ecb4b520e5.json",
+					"name" : "appTrapezoidSample_copy_qml",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appTrapezoidSample_copy_res::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appTrapezoidSample_copy_res-Debug-c279d9b7aa0496ce2657.json",
+					"name" : "appTrapezoidSample_copy_res",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appTrapezoidSample_qmlimportscan::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appTrapezoidSample_qmlimportscan-Debug-ba915be6659fd551a573.json",
+					"name" : "appTrapezoidSample_qmlimportscan",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appTrapezoidSample_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appTrapezoidSample_qmllint-Debug-75c96eb9b944d4fe8182.json",
+					"name" : "appTrapezoidSample_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appTrapezoidSample_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appTrapezoidSample_qmllint_json-Debug-13c0f8c96d0becf9e92d.json",
+					"name" : "appTrapezoidSample_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appTrapezoidSample_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appTrapezoidSample_qmllint_module-Debug-32e7625da4e54de25f97.json",
+					"name" : "appTrapezoidSample_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appTrapezoidSample_qmltyperegistration::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appTrapezoidSample_qmltyperegistration-Debug-183fb17baf5991a9b9f1.json",
+					"name" : "appTrapezoidSample_qmltyperegistration",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "module_appTrapezoidSample_aotstats_target::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-module_appTrapezoidSample_aotstats_target-Debug-155923fdb1d39feaacfe.json",
+					"name" : "module_appTrapezoidSample_aotstats_target",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/user/Documents/TrapezoidSample/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug",
+		"source" : "C:/Users/user/Documents/TrapezoidSample"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

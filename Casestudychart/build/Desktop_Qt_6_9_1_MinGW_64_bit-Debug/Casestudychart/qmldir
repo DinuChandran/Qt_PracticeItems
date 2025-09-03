@@ -1,0 +1,5 @@
+module Casestudychart
+typeinfo appCasestudychart.qmltypes
+prefer :/qt/qml/Casestudychart/
+Main 1.0 Main.qml
+

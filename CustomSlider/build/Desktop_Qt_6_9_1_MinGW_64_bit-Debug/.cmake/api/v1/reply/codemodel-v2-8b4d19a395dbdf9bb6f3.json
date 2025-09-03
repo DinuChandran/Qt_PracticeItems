@@ -1,0 +1,196 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-28a035fa76d55e7dc6ce.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "CustomSlider",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "all_aotstats::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_aotstats-Debug-238dc13e3e569a52e603.json",
+					"name" : "all_aotstats",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint-Debug-cc29f81728dac9f025a7.json",
+					"name" : "all_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_json-Debug-2540245097eca6247d77.json",
+					"name" : "all_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_module-Debug-d41c07655eb83129c055.json",
+					"name" : "all_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmltyperegistrations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmltyperegistrations-Debug-af7d695bb721db8e45c0.json",
+					"name" : "all_qmltyperegistrations",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appCustomSlider::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appCustomSlider-Debug-9393498add2b8f0c62ff.json",
+					"name" : "appCustomSlider",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appCustomSlider_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appCustomSlider_autogen-Debug-72cc7c0d217b610672d8.json",
+					"name" : "appCustomSlider_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appCustomSlider_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appCustomSlider_autogen_timestamp_deps-Debug-abe5ed5d8b76bfced7cf.json",
+					"name" : "appCustomSlider_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appCustomSlider_copy_qml::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appCustomSlider_copy_qml-Debug-6f559c617f675dd85343.json",
+					"name" : "appCustomSlider_copy_qml",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appCustomSlider_copy_res::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appCustomSlider_copy_res-Debug-dd11373d0803ec3eae2d.json",
+					"name" : "appCustomSlider_copy_res",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appCustomSlider_qmlimportscan::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appCustomSlider_qmlimportscan-Debug-89ff1a721f8bfcab0f72.json",
+					"name" : "appCustomSlider_qmlimportscan",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appCustomSlider_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appCustomSlider_qmllint-Debug-3895a2fac28d2d42248e.json",
+					"name" : "appCustomSlider_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appCustomSlider_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appCustomSlider_qmllint_json-Debug-df3d4f44ffbe9ce99c49.json",
+					"name" : "appCustomSlider_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appCustomSlider_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appCustomSlider_qmllint_module-Debug-41400dcf4406ebe5f98e.json",
+					"name" : "appCustomSlider_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appCustomSlider_qmltyperegistration::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appCustomSlider_qmltyperegistration-Debug-bb6b8ff725d855a007b4.json",
+					"name" : "appCustomSlider_qmltyperegistration",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "module_appCustomSlider_aotstats_target::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-module_appCustomSlider_aotstats_target-Debug-5ef566e5cbf73682bf0c.json",
+					"name" : "module_appCustomSlider_aotstats_target",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/user/Documents/CustomSlider/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug",
+		"source" : "C:/Users/user/Documents/CustomSlider"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

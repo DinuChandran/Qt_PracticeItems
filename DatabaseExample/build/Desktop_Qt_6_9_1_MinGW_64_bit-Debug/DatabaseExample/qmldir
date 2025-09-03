@@ -1,0 +1,4 @@
+module DatabaseExample
+typeinfo appDatabaseExample.qmltypes
+prefer :/qt/qml/DatabaseExample/
+

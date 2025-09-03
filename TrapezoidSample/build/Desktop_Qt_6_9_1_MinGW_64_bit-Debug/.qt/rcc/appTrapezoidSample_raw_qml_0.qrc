@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/TrapezoidSample/">
+    <file alias="Main.qml">C:/Users/user/Documents/TrapezoidSample/Main.qml</file>
+  </qresource>
+</RCC>
+

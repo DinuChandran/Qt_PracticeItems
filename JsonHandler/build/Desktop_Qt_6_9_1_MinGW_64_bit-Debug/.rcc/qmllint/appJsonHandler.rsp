@@ -1,0 +1,7 @@
+--bare
+-I
+C:/Users/user/Documents/JsonHandler/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug
+-I
+C:/Qt/6.9.1/mingw_64/qml
+--resource
+C:/Users/user/Documents/JsonHandler/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/.qt/rcc/qmake_JsonHandler.qrc

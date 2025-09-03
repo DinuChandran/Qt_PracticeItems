@@ -1,0 +1,5 @@
+module Casestudy
+typeinfo appCasestudy.qmltypes
+prefer :/qt/qml/Casestudy/
+Main 1.0 Main.qml
+

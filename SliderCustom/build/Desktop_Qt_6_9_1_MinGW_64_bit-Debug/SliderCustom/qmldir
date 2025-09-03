@@ -1,0 +1,5 @@
+module SliderCustom
+typeinfo appSliderCustom.qmltypes
+prefer :/qt/qml/SliderCustom/
+Main 1.0 Main.qml
+

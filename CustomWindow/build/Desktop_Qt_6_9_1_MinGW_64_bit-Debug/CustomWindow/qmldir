@@ -1,0 +1,4 @@
+module CustomWindow
+typeinfo appCustomWindow.qmltypes
+prefer :/qt/qml/CustomWindow/
+

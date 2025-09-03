@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/CustomSlider">
+    <file alias="qmldir">C:/Users/user/Documents/CustomSlider/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/CustomSlider/qmldir</file>
+  </qresource>
+</RCC>
+

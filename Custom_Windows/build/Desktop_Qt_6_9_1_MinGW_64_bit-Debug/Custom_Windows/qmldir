@@ -1,0 +1,5 @@
+module Custom_Windows
+typeinfo appCustom_Windows.qmltypes
+prefer :/qt/qml/Custom_Windows/
+Main 1.0 Main.qml
+

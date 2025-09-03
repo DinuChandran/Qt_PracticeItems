@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/DatabaseExample/">
+    <file alias="Resources.qrc">C:/Users/user/Documents/DatabaseExample/Resources.qrc</file>
+  </qresource>
+</RCC>
+

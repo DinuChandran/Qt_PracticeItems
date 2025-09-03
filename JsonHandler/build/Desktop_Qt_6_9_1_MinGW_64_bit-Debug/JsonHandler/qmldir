@@ -1,0 +1,4 @@
+module JsonHandler
+typeinfo appJsonHandler.qmltypes
+prefer :/qt/qml/JsonHandler/
+

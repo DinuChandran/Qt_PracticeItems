@@ -1,0 +1,2 @@
+C:/Users/user/Documents/DatabaseExample/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/appDatabaseExample_autogen/include/../EWIEGA46WW/moc_databasemanager.cpp.json
+C:/Users/user/Documents/DatabaseExample/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/appDatabaseExample_autogen/include/../EWIEGA46WW/moc_peoplemodel.cpp.json

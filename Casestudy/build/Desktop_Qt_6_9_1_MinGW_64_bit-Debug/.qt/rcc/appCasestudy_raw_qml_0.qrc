@@ -1,0 +1,7 @@
+<RCC>
+  <qresource prefix="/qt/qml/Casestudy/">
+    <file alias="Main.qml">C:/Users/user/Documents/Casestudy/Main.qml</file>
+    <file alias="Resources.qrc">C:/Users/user/Documents/Casestudy/Resources.qrc</file>
+  </qresource>
+</RCC>
+

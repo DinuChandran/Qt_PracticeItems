@@ -1,0 +1,32 @@
+{
+    "classes": [
+        {
+            "className": "Backend",
+            "lineNumber": 9,
+            "methods": [
+                {
+                    "access": "public",
+                    "index": 0,
+                    "name": "randomMessage",
+                    "returnType": "QString"
+                },
+                {
+                    "access": "public",
+                    "index": 1,
+                    "name": "getMessage",
+                    "returnType": "QString"
+                }
+            ],
+            "object": true,
+            "qualifiedClassName": "Backend",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "backend.h",
+    "outputRevision": 69
+}

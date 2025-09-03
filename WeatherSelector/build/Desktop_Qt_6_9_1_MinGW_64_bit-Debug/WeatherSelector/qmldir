@@ -1,0 +1,5 @@
+module WeatherSelector
+typeinfo appWeatherSelector.qmltypes
+prefer :/qt/qml/WeatherSelector/
+Main 1.0 Main.qml
+

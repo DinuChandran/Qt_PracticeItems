@@ -1,0 +1,196 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-338f62d84b296d6a0c94.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "AnimationRect",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "all_aotstats::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_aotstats-Debug-55da17bb0af7379dac92.json",
+					"name" : "all_aotstats",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint-Debug-c0baa48ee758870b0169.json",
+					"name" : "all_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_json-Debug-4dc399bf022c000c491d.json",
+					"name" : "all_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_module-Debug-220dfc69bfeab8f6b248.json",
+					"name" : "all_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmltyperegistrations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmltyperegistrations-Debug-a68cd10b196e10c4a26e.json",
+					"name" : "all_qmltyperegistrations",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appAnimationRect::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appAnimationRect-Debug-05cf155405c1ee8f3c8d.json",
+					"name" : "appAnimationRect",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appAnimationRect_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appAnimationRect_autogen-Debug-4d85c02c8d96d81448b0.json",
+					"name" : "appAnimationRect_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appAnimationRect_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appAnimationRect_autogen_timestamp_deps-Debug-5cb0f908c91e951e4c07.json",
+					"name" : "appAnimationRect_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appAnimationRect_copy_qml::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appAnimationRect_copy_qml-Debug-724aa10f7b3208b141a9.json",
+					"name" : "appAnimationRect_copy_qml",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appAnimationRect_copy_res::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appAnimationRect_copy_res-Debug-dfd6311dd166ee388300.json",
+					"name" : "appAnimationRect_copy_res",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appAnimationRect_qmlimportscan::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appAnimationRect_qmlimportscan-Debug-0f9f98a2d2197b62ee1d.json",
+					"name" : "appAnimationRect_qmlimportscan",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appAnimationRect_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appAnimationRect_qmllint-Debug-28ae226b5d945b6334c0.json",
+					"name" : "appAnimationRect_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appAnimationRect_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appAnimationRect_qmllint_json-Debug-b8bc4dc6d425d5e2da3b.json",
+					"name" : "appAnimationRect_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appAnimationRect_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appAnimationRect_qmllint_module-Debug-7b95a9a95a05cdf1f460.json",
+					"name" : "appAnimationRect_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appAnimationRect_qmltyperegistration::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appAnimationRect_qmltyperegistration-Debug-3adb5ddc98e09e408ae5.json",
+					"name" : "appAnimationRect_qmltyperegistration",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "module_appAnimationRect_aotstats_target::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-module_appAnimationRect_aotstats_target-Debug-7a40795c3aa9d6eff431.json",
+					"name" : "module_appAnimationRect_aotstats_target",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/user/Documents/AnimationRect/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug",
+		"source" : "C:/Users/user/Documents/AnimationRect"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

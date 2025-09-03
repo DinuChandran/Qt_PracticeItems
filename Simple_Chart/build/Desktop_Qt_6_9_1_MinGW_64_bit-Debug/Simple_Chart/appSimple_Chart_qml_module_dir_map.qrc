@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="/qt/qml/Simple_Chart">C:/Users/user/Documents/Simple_Chart/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/Simple_Chart</file>
+
+  </qresource>
+</RCC>

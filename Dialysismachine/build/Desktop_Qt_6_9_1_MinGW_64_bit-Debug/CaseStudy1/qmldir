@@ -1,0 +1,13 @@
+module CaseStudy1
+typeinfo appCaseStudy1.qmltypes
+prefer :/qt/qml/CaseStudy1/
+Main 1.0 Main.qml
+PostTreatmentUI 1.0 PostTreatmentUI.qml
+Redrectangle 1.0 Redrectangle.qml
+Layeredbutton 1.0 Layeredbutton.qml
+MeasurementRect 1.0 MeasurementRect.qml
+DisplayTabView 1.0 DisplayTabView.qml
+Footer 1.0 Footer.qml
+ActionBar 1.0 ActionBar.qml
+BlueButton 1.0 BlueButton.qml
+

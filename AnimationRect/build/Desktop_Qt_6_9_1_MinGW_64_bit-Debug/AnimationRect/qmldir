@@ -1,0 +1,5 @@
+module AnimationRect
+typeinfo appAnimationRect.qmltypes
+prefer :/qt/qml/AnimationRect/
+Main 1.0 Main.qml
+

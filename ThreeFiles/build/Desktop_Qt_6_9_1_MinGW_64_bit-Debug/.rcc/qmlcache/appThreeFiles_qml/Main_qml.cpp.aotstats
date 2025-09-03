@@ -1,0 +1,20 @@
+[
+    {
+        "moduleFiles": [
+            {
+                "entries": [
+                    {
+                        "codegenSuccessful": true,
+                        "column": 27,
+                        "durationMicroseconds": 255,
+                        "errorMessage": "",
+                        "functionName": "centerIn",
+                        "line": 11
+                    }
+                ],
+                "filePath": "C:/Users/user/Documents/ThreeFiles/qml/Main.qml"
+            }
+        ],
+        "moduleId": "ThreeFiles(appThreeFiles)"
+    }
+]

@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/JsonHandler/">
+    <file alias="Resources.qrc">C:/Users/user/Documents/JsonHandler/Resources.qrc</file>
+  </qresource>
+</RCC>
+

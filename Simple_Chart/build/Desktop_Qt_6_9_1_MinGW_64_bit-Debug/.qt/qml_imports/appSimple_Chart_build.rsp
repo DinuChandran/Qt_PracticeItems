@@ -1,0 +1,14 @@
+-rootPath
+C:/Users/user/Documents/Simple_Chart
+-cmake-output
+-output-file
+C:/Users/user/Documents/Simple_Chart/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/.qt/qml_imports/appSimple_Chart_build.cmake
+-importPath
+C:/Users/user/Documents/Simple_Chart/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/Simple_Chart
+-importPath
+C:/Users/user/Documents/Simple_Chart/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug
+-importPath
+C:/Qt/6.9.1/mingw_64/qml
+-qrcFiles
+C:/Users/user/Documents/Simple_Chart/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/.qt/rcc/qmake_Simple_Chart.qrc
+C:/Users/user/Documents/Simple_Chart/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/.qt/rcc/appSimple_Chart_raw_qml_0.qrc

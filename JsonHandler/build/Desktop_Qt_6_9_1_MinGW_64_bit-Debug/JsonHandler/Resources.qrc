@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/">
+        <file>data/config.json</file>
+        <file>qml/Main.qml</file>
+    </qresource>
+</RCC>

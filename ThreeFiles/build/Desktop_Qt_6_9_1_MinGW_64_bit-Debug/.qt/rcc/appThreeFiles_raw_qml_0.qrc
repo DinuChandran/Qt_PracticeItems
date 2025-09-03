@@ -1,0 +1,8 @@
+<RCC>
+  <qresource prefix="/qt/qml/ThreeFiles/">
+    <file alias="qml/ButtonStyle.qml">C:/Users/user/Documents/ThreeFiles/qml/ButtonStyle.qml</file>
+    <file alias="qml/Theme.qml">C:/Users/user/Documents/ThreeFiles/qml/Theme.qml</file>
+    <file alias="qml/Main.qml">C:/Users/user/Documents/ThreeFiles/qml/Main.qml</file>
+  </qresource>
+</RCC>
+

@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/Trapezoid">
+    <file alias="qmldir">C:/Users/user/Documents/Trapezoid/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/Trapezoid/qmldir</file>
+  </qresource>
+</RCC>
+

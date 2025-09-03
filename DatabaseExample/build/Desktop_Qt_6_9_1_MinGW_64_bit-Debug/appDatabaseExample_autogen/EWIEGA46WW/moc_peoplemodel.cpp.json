@@ -1,0 +1,18 @@
+{
+    "classes": [
+        {
+            "className": "PeopleModel",
+            "lineNumber": 6,
+            "object": true,
+            "qualifiedClassName": "PeopleModel",
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QSqlQueryModel"
+                }
+            ]
+        }
+    ],
+    "inputFile": "peoplemodel.h",
+    "outputRevision": 69
+}

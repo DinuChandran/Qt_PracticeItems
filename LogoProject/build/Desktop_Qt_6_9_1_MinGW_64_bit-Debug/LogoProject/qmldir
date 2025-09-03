@@ -1,0 +1,4 @@
+module LogoProject
+typeinfo appLogoProject.qmltypes
+prefer :/qt/qml/LogoProject/
+

@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/">
+    <file alias="/qt/qml/Custom_Windows">C:/Users/user/Documents/Custom_Windows/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/Custom_Windows</file>
+
+  </qresource>
+</RCC>

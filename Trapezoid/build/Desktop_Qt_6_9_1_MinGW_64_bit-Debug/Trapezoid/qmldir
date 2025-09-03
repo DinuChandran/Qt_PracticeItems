@@ -1,0 +1,5 @@
+module Trapezoid
+typeinfo appTrapezoid.qmltypes
+prefer :/qt/qml/Trapezoid/
+Main 1.0 Main.qml
+

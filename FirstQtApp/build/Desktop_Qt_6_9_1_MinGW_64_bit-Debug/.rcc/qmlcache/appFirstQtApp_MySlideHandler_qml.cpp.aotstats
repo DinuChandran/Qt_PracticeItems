@@ -1,0 +1,44 @@
+[
+    {
+        "moduleFiles": [
+            {
+                "entries": [
+                    {
+                        "codegenSuccessful": true,
+                        "column": 19,
+                        "durationMicroseconds": 258,
+                        "errorMessage": "",
+                        "functionName": "fillMode",
+                        "line": 14
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 23,
+                        "durationMicroseconds": 67,
+                        "errorMessage": "",
+                        "functionName": "fill",
+                        "line": 13
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 17,
+                        "durationMicroseconds": 100,
+                        "errorMessage": "Cannot access value for name slideHandler",
+                        "functionName": "target",
+                        "line": 18
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 27,
+                        "durationMicroseconds": 0,
+                        "errorMessage": "Could not find signal \"messageChanged\".",
+                        "functionName": "onMessageChanged",
+                        "line": 19
+                    }
+                ],
+                "filePath": "C:/Users/user/Documents/FirstQtApp/MySlideHandler.qml"
+            }
+        ],
+        "moduleId": "FirstQtApp(appFirstQtApp)"
+    }
+]

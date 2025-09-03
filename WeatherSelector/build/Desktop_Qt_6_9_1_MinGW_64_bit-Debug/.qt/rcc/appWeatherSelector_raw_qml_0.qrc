@@ -1,0 +1,7 @@
+<RCC>
+  <qresource prefix="/qt/qml/WeatherSelector/">
+    <file alias="Main.qml">C:/Users/user/Documents/WeatherSelector/Main.qml</file>
+    <file alias="Resources.qrc">C:/Users/user/Documents/WeatherSelector/Resources.qrc</file>
+  </qresource>
+</RCC>
+

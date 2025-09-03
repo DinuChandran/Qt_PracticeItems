@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/LogoProject">
+    <file alias="qmldir">C:/Users/user/Documents/LogoProject/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/LogoProject/qmldir</file>
+  </qresource>
+</RCC>
+

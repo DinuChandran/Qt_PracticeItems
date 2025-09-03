@@ -1,0 +1,44 @@
+[
+    {
+        "moduleFiles": [
+            {
+                "entries": [
+                    {
+                        "codegenSuccessful": true,
+                        "column": 15,
+                        "durationMicroseconds": 1896,
+                        "errorMessage": "",
+                        "functionName": "text",
+                        "line": 20
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 27,
+                        "durationMicroseconds": 73,
+                        "errorMessage": "",
+                        "functionName": "centerIn",
+                        "line": 16
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 25,
+                        "durationMicroseconds": 100,
+                        "errorMessage": "",
+                        "functionName": "pointSize",
+                        "line": 18
+                    },
+                    {
+                        "codegenSuccessful": true,
+                        "column": 22,
+                        "durationMicroseconds": 344,
+                        "errorMessage": "",
+                        "functionName": "onTriggered",
+                        "line": 27
+                    }
+                ],
+                "filePath": "C:/Users/user/Documents/CaseStudy1/Footer.qml"
+            }
+        ],
+        "moduleId": "CaseStudy1(appCaseStudy1)"
+    }
+]

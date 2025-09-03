@@ -1,0 +1,196 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-14d3a82f60261fd3dd8a.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "WeatherSelector",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "all_aotstats::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_aotstats-Debug-c2ae09dbf0ed62f38a19.json",
+					"name" : "all_aotstats",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint-Debug-8c1338eee1acada0de01.json",
+					"name" : "all_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_json-Debug-f7f925525e3550ee40d2.json",
+					"name" : "all_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_module-Debug-772b68a99f8bdd0db5b0.json",
+					"name" : "all_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmltyperegistrations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmltyperegistrations-Debug-bad68376a8c270d57d9f.json",
+					"name" : "all_qmltyperegistrations",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appWeatherSelector::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appWeatherSelector-Debug-7bce1fcd0cd5ce7037ba.json",
+					"name" : "appWeatherSelector",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appWeatherSelector_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appWeatherSelector_autogen-Debug-2290333e82bd60af2d60.json",
+					"name" : "appWeatherSelector_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appWeatherSelector_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appWeatherSelector_autogen_timestamp_deps-Debug-595230ebd2967813d9e1.json",
+					"name" : "appWeatherSelector_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appWeatherSelector_copy_qml::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appWeatherSelector_copy_qml-Debug-b957df0bf6c699bc17ad.json",
+					"name" : "appWeatherSelector_copy_qml",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appWeatherSelector_copy_res::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appWeatherSelector_copy_res-Debug-68ae8a741ee581995704.json",
+					"name" : "appWeatherSelector_copy_res",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appWeatherSelector_qmlimportscan::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appWeatherSelector_qmlimportscan-Debug-2a9f065dbc5c6bcde95c.json",
+					"name" : "appWeatherSelector_qmlimportscan",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appWeatherSelector_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appWeatherSelector_qmllint-Debug-c0e57d2222e3655bfa8a.json",
+					"name" : "appWeatherSelector_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appWeatherSelector_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appWeatherSelector_qmllint_json-Debug-73bceedac5d20aa30cb8.json",
+					"name" : "appWeatherSelector_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appWeatherSelector_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appWeatherSelector_qmllint_module-Debug-b1d7dbbfa2ada9dedf11.json",
+					"name" : "appWeatherSelector_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appWeatherSelector_qmltyperegistration::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appWeatherSelector_qmltyperegistration-Debug-fdd1baba2700be3f3810.json",
+					"name" : "appWeatherSelector_qmltyperegistration",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "module_appWeatherSelector_aotstats_target::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-module_appWeatherSelector_aotstats_target-Debug-f013263e31ca41434f4d.json",
+					"name" : "module_appWeatherSelector_aotstats_target",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/user/Documents/WeatherSelector/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug",
+		"source" : "C:/Users/user/Documents/WeatherSelector"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

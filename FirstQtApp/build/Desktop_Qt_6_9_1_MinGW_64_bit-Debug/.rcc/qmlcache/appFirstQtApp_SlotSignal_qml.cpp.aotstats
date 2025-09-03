@@ -1,0 +1,36 @@
+[
+    {
+        "moduleFiles": [
+            {
+                "entries": [
+                    {
+                        "codegenSuccessful": true,
+                        "column": 27,
+                        "durationMicroseconds": 223,
+                        "errorMessage": "",
+                        "functionName": "centerIn",
+                        "line": 11
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 17,
+                        "durationMicroseconds": 78,
+                        "errorMessage": "Cannot access value for name notifier",
+                        "functionName": "target",
+                        "line": 16
+                    },
+                    {
+                        "codegenSuccessful": false,
+                        "column": 27,
+                        "durationMicroseconds": 0,
+                        "errorMessage": "Could not find signal \"messageChanged\".",
+                        "functionName": "onMessageChanged",
+                        "line": 17
+                    }
+                ],
+                "filePath": "C:/Users/user/Documents/FirstQtApp/SlotSignal.qml"
+            }
+        ],
+        "moduleId": "FirstQtApp(appFirstQtApp)"
+    }
+]

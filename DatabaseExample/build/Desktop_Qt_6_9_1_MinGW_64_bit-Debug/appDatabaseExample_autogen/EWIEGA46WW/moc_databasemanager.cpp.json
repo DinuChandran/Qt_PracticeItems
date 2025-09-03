@@ -1,0 +1,51 @@
+{
+    "classes": [
+        {
+            "className": "DatabaseManager",
+            "lineNumber": 8,
+            "object": true,
+            "properties": [
+                {
+                    "constant": true,
+                    "designable": true,
+                    "final": false,
+                    "index": 0,
+                    "name": "peopleModel",
+                    "read": "peopleModel",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "PeopleModel*",
+                    "user": false
+                }
+            ],
+            "qualifiedClassName": "DatabaseManager",
+            "slots": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "name",
+                            "type": "QString"
+                        },
+                        {
+                            "name": "age",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 0,
+                    "name": "addPerson",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "databasemanager.h",
+    "outputRevision": 69
+}

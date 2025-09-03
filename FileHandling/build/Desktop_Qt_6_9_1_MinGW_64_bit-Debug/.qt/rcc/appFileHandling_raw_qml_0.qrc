@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/FileHandling/">
+    <file alias="Resources.qrc">C:/Users/user/Documents/FileHandling/Resources.qrc</file>
+  </qresource>
+</RCC>
+

@@ -1,0 +1,133 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-3779230a8448bc80de18.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "DatabaseExample",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "all_aotstats::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_aotstats-Debug-eb46bc8776e06840ad01.json",
+					"name" : "all_aotstats",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmltyperegistrations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmltyperegistrations-Debug-9a5d177c3d66bd97a294.json",
+					"name" : "all_qmltyperegistrations",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appDatabaseExample::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appDatabaseExample-Debug-8a62d5fcebde52b18395.json",
+					"name" : "appDatabaseExample",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appDatabaseExample_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appDatabaseExample_autogen-Debug-03687c46c4d4cbe238ec.json",
+					"name" : "appDatabaseExample_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appDatabaseExample_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appDatabaseExample_autogen_timestamp_deps-Debug-4dac7abeffab82682569.json",
+					"name" : "appDatabaseExample_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appDatabaseExample_copy_qml::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appDatabaseExample_copy_qml-Debug-32fed73886631b05c27f.json",
+					"name" : "appDatabaseExample_copy_qml",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appDatabaseExample_copy_res::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appDatabaseExample_copy_res-Debug-7a89b3dd03161b21d3e5.json",
+					"name" : "appDatabaseExample_copy_res",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appDatabaseExample_qmlimportscan::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appDatabaseExample_qmlimportscan-Debug-b0d3fd78a32119c4be16.json",
+					"name" : "appDatabaseExample_qmlimportscan",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appDatabaseExample_qmltyperegistration::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appDatabaseExample_qmltyperegistration-Debug-c4bfe0c6a2ac7fdeae37.json",
+					"name" : "appDatabaseExample_qmltyperegistration",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/user/Documents/DatabaseExample/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug",
+		"source" : "C:/Users/user/Documents/DatabaseExample"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

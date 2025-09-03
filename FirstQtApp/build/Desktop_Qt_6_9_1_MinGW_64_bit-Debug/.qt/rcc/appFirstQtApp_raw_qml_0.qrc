@@ -1,0 +1,28 @@
+<RCC>
+  <qresource prefix="/qt/qml/FirstQtApp/">
+    <file alias="Main.qml">C:/Users/user/Documents/FirstQtApp/Main.qml</file>
+    <file alias="function.js">C:/Users/user/Documents/FirstQtApp/function.js</file>
+    <file alias="MyRectangle.qml">C:/Users/user/Documents/FirstQtApp/MyRectangle.qml</file>
+    <file alias="callables.js">C:/Users/user/Documents/FirstQtApp/callables.js</file>
+    <file alias="CPPbackend.qml">C:/Users/user/Documents/FirstQtApp/CPPbackend.qml</file>
+    <file alias="MyHandler.qml">C:/Users/user/Documents/FirstQtApp/MyHandler.qml</file>
+    <file alias="SlotSignal.qml">C:/Users/user/Documents/FirstQtApp/SlotSignal.qml</file>
+    <file alias="Images.qml">C:/Users/user/Documents/FirstQtApp/Images.qml</file>
+    <file alias="MySlideHandler.qml">C:/Users/user/Documents/FirstQtApp/MySlideHandler.qml</file>
+    <file alias="DynamicShape.qml">C:/Users/user/Documents/FirstQtApp/DynamicShape.qml</file>
+    <file alias="TextInput.qml">C:/Users/user/Documents/FirstQtApp/TextInput.qml</file>
+    <file alias="Buttons.qml">C:/Users/user/Documents/FirstQtApp/Buttons.qml</file>
+    <file alias="GlossyButton.qml">C:/Users/user/Documents/FirstQtApp/GlossyButton.qml</file>
+    <file alias="GlossyBasic.qml">C:/Users/user/Documents/FirstQtApp/GlossyBasic.qml</file>
+    <file alias="Anchors.qml">C:/Users/user/Documents/FirstQtApp/Anchors.qml</file>
+    <file alias="Relative.qml">C:/Users/user/Documents/FirstQtApp/Relative.qml</file>
+    <file alias="TenButtons.qml">C:/Users/user/Documents/FirstQtApp/TenButtons.qml</file>
+    <file alias="ShapeChanger.qml">C:/Users/user/Documents/FirstQtApp/ShapeChanger.qml</file>
+    <file alias="Quotes.qml">C:/Users/user/Documents/FirstQtApp/Quotes.qml</file>
+    <file alias="Navigate.qml">C:/Users/user/Documents/FirstQtApp/Navigate.qml</file>
+    <file alias="HomePage.qml">C:/Users/user/Documents/FirstQtApp/HomePage.qml</file>
+    <file alias="SecondPage.qml">C:/Users/user/Documents/FirstQtApp/SecondPage.qml</file>
+    <file alias="WeatherSelector.qml">C:/Users/user/Documents/FirstQtApp/WeatherSelector.qml</file>
+  </qresource>
+</RCC>
+

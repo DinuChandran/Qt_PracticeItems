@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/">
+        <file>images/logo.png</file>
+        <file>qml/Main.qml</file>
+    </qresource>
+</RCC>

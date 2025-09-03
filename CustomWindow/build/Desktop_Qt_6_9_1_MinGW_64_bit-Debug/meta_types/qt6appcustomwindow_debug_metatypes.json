@@ -1,0 +1,34 @@
+[
+    {
+        "classes": [
+            {
+                "className": "FileManager",
+                "lineNumber": 7,
+                "methods": [
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "folderpath",
+                                "type": "QString"
+                            }
+                        ],
+                        "index": 0,
+                        "name": "listFiles",
+                        "returnType": "QStringList"
+                    }
+                ],
+                "object": true,
+                "qualifiedClassName": "FileManager",
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QObject"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "filemanager.h",
+        "outputRevision": 69
+    }
+]

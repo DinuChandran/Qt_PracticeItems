@@ -1,0 +1,4 @@
+module ChartXlsExample
+typeinfo appChartXlsExample.qmltypes
+prefer :/qt/qml/ChartXlsExample/
+

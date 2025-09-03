@@ -1,0 +1,40 @@
+{
+    "classes": [
+        {
+            "className": "SlideHandler",
+            "lineNumber": 8,
+            "object": true,
+            "qualifiedClassName": "SlideHandler",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "message",
+                            "type": "QString"
+                        }
+                    ],
+                    "index": 0,
+                    "name": "messageChanged",
+                    "returnType": "void"
+                }
+            ],
+            "slots": [
+                {
+                    "access": "public",
+                    "index": 1,
+                    "name": "sendMessage",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "SlideHandler.h",
+    "outputRevision": 69
+}

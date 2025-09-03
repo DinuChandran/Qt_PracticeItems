@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/GridLayoutAnimation">
+    <file alias="qmldir">C:/Users/user/Documents/GridLayoutAnimation/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/GridLayoutAnimation/qmldir</file>
+  </qresource>
+</RCC>
+

@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/LogoProject/">
+    <file alias="ResourcePro.qrc">C:/Users/user/Documents/LogoProject/ResourcePro.qrc</file>
+  </qresource>
+</RCC>
+

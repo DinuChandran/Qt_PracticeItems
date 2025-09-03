@@ -1,0 +1,14 @@
+-rootPath
+C:/Users/user/Documents/DatabaseExample
+-cmake-output
+-output-file
+C:/Users/user/Documents/DatabaseExample/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/.qt/qml_imports/appDatabaseExample_conf.cmake
+-importPath
+C:/Users/user/Documents/DatabaseExample/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/DatabaseExample
+-importPath
+C:/Users/user/Documents/DatabaseExample/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug
+-importPath
+C:/Qt/6.9.1/mingw_64/qml
+-qrcFiles
+C:/Users/user/Documents/DatabaseExample/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/.qt/rcc/qmake_DatabaseExample.qrc
+C:/Users/user/Documents/DatabaseExample/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/.qt/rcc/appDatabaseExample_raw_qml_0.qrc

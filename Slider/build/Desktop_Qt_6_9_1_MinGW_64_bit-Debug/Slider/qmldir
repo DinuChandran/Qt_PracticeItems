@@ -1,0 +1,5 @@
+module Slider
+typeinfo appSlider.qmltypes
+prefer :/qt/qml/Slider/
+Main 1.0 Main.qml
+

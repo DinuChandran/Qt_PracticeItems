@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/CustomWindow/">
+    <file alias="Resources.qrc">C:/Users/user/Documents/CustomWindow/Resources.qrc</file>
+  </qresource>
+</RCC>
+

@@ -1,0 +1,25 @@
+<RCC>
+    <qresource prefix="/">
+        <file>images/humidity.png</file>
+        <file>images/temp.png</file>
+        <file>images/weather.png</file>
+        <file>images/weather1.png</file>
+        <file>images/weather2.png</file>
+        <file>images/weather3.png</file>
+        <file>images/weather4.png</file>
+        <file>images/high-temperature.png</file>
+        <file>images/temperature.png</file>
+        <file>images/water.png</file>
+        <file>images/wind.png</file>
+        <file>images/windspeed.png</file>
+        <file>images/feelslike.png</file>
+        <file>images/dailyweather.png</file>
+        <file>images/location.png</file>
+        <file>images/dailyweather1.png</file>
+        <file>images/dailyweather2.png</file>
+        <file>images/dailyweather3.png</file>
+        <file>images/dailyweather4.png</file>
+        <file>images/dailyweather5.png</file>
+        <file>images/dailyweather7.png</file>
+    </qresource>
+</RCC>

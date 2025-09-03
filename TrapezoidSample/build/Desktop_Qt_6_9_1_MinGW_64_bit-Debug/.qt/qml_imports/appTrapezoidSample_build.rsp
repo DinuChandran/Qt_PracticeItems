@@ -1,0 +1,14 @@
+-rootPath
+C:/Users/user/Documents/TrapezoidSample
+-cmake-output
+-output-file
+C:/Users/user/Documents/TrapezoidSample/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/.qt/qml_imports/appTrapezoidSample_build.cmake
+-importPath
+C:/Users/user/Documents/TrapezoidSample/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/TrapezoidSample
+-importPath
+C:/Users/user/Documents/TrapezoidSample/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug
+-importPath
+C:/Qt/6.9.1/mingw_64/qml
+-qrcFiles
+C:/Users/user/Documents/TrapezoidSample/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/.qt/rcc/qmake_TrapezoidSample.qrc
+C:/Users/user/Documents/TrapezoidSample/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/.qt/rcc/appTrapezoidSample_raw_qml_0.qrc

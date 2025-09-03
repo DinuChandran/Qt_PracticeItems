@@ -1,0 +1,14 @@
+-rootPath
+C:/Users/user/Documents/JsonHandler
+-cmake-output
+-output-file
+C:/Users/user/Documents/JsonHandler/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/.qt/qml_imports/appJsonHandler_build.cmake
+-importPath
+C:/Users/user/Documents/JsonHandler/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/JsonHandler
+-importPath
+C:/Users/user/Documents/JsonHandler/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug
+-importPath
+C:/Qt/6.9.1/mingw_64/qml
+-qrcFiles
+C:/Users/user/Documents/JsonHandler/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/.qt/rcc/qmake_JsonHandler.qrc
+C:/Users/user/Documents/JsonHandler/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/.qt/rcc/appJsonHandler_raw_qml_0.qrc

@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/MultiFiles/">
+    <file alias="resources.qrc">C:/Users/user/Documents/MultiFiles/resources.qrc</file>
+  </qresource>
+</RCC>
+

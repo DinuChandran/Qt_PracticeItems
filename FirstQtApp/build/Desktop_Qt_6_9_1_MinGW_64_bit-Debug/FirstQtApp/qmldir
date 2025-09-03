@@ -1,0 +1,25 @@
+module FirstQtApp
+typeinfo appFirstQtApp.qmltypes
+prefer :/qt/qml/FirstQtApp/
+Main 1.0 Main.qml
+MyRectangle 1.0 MyRectangle.qml
+CPPbackend 1.0 CPPbackend.qml
+MyHandler 1.0 MyHandler.qml
+SlotSignal 1.0 SlotSignal.qml
+Images 1.0 Images.qml
+MySlideHandler 1.0 MySlideHandler.qml
+DynamicShape 1.0 DynamicShape.qml
+TextInput 1.0 TextInput.qml
+Buttons 1.0 Buttons.qml
+GlossyButton 1.0 GlossyButton.qml
+GlossyBasic 1.0 GlossyBasic.qml
+Anchors 1.0 Anchors.qml
+Relative 1.0 Relative.qml
+TenButtons 1.0 TenButtons.qml
+ShapeChanger 1.0 ShapeChanger.qml
+Quotes 1.0 Quotes.qml
+Navigate 1.0 Navigate.qml
+HomePage 1.0 HomePage.qml
+SecondPage 1.0 SecondPage.qml
+WeatherSelector 1.0 WeatherSelector.qml
+

@@ -1,0 +1,3 @@
+set(__QT_DEPLOY_TARGET_appLogoProject_FILE C:/Users/user/Documents/LogoProject/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/appLogoProject.exe)
+set(__QT_DEPLOY_TARGET_appLogoProject_TYPE EXECUTABLE)
+set(__QT_DEPLOY_TARGET_appLogoProject_RUNTIME_DLLS C:/Qt/6.9.1/mingw_64/bin/Qt6Quick.dll;C:/Qt/6.9.1/mingw_64/bin/Qt6QmlMeta.dll;C:/Qt/6.9.1/mingw_64/bin/Qt6QmlWorkerScript.dll;C:/Qt/6.9.1/mingw_64/bin/Qt6QmlModels.dll;C:/Qt/6.9.1/mingw_64/bin/Qt6Qml.dll;C:/Qt/6.9.1/mingw_64/bin/Qt6Network.dll;C:/Qt/6.9.1/mingw_64/bin/Qt6OpenGL.dll;C:/Qt/6.9.1/mingw_64/bin/Qt6Gui.dll;C:/Qt/6.9.1/mingw_64/bin/Qt6Core.dll)

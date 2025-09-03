@@ -1,0 +1,7 @@
+module CustomWindow
+linktarget appCustomWindowplugin
+optional plugin appCustomWindowplugin
+classname CustomWindowPlugin
+typeinfo appCustomWindow.qmltypes
+prefer :/qt/qml/CustomWindow/
+

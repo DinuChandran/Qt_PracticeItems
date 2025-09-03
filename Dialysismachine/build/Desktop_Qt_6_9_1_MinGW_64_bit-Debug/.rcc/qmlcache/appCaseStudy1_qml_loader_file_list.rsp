@@ -1,0 +1,13 @@
+--resource
+C:/Users/user/Documents/Dialysismachine/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/.qt/rcc/qmake_CaseStudy1.qrc
+--resource
+C:/Users/user/Documents/Dialysismachine/build/Desktop_Qt_6_9_1_MinGW_64_bit-Debug/.qt/rcc/appCaseStudy1_raw_qml_0.qrc
+/qt/qml/CaseStudy1/Main.qml
+/qt/qml/CaseStudy1/PostTreatmentUI.qml
+/qt/qml/CaseStudy1/Redrectangle.qml
+/qt/qml/CaseStudy1/Layeredbutton.qml
+/qt/qml/CaseStudy1/MeasurementRect.qml
+/qt/qml/CaseStudy1/DisplayTabView.qml
+/qt/qml/CaseStudy1/Footer.qml
+/qt/qml/CaseStudy1/ActionBar.qml
+/qt/qml/CaseStudy1/BlueButton.qml

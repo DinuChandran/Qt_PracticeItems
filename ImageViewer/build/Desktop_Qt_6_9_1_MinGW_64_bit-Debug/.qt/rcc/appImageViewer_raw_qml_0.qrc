@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/ImageViewer/">
+    <file alias="Resources.qrc">C:/Users/user/Documents/ImageViewer/Resources.qrc</file>
+  </qresource>
+</RCC>
+

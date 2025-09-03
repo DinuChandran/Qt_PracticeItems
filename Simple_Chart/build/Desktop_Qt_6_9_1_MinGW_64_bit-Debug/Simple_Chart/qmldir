@@ -1,0 +1,5 @@
+module Simple_Chart
+typeinfo appSimple_Chart.qmltypes
+prefer :/qt/qml/Simple_Chart/
+Main 1.0 Main.qml
+
